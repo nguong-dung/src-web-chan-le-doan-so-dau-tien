@@ -1,0 +1,26 @@
+
+.server h5{
+    background-color: #a94614;
+    padding: 12px 20px;
+    color: #ffffff;
+}
+
+.server .content-server{
+    padding: 20px;
+}
+
+.server .chat,
+.server .dudoan,
+.server .ketqua{
+    border:2px solid #a94614 !important; 
+}
+
+.server .chat .chat-content{
+    border: 2px solid #a94614 !important;
+    padding: 10px;
+    border-radius: 0 0 5px 5px;
+}
+
+.server .content-server .text-dudoan{
+    color: #a94614;
+}

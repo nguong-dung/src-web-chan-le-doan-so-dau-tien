@@ -1,0 +1,20 @@
+.music h2{
+    background-color: #a94614;
+    padding: 10px;
+    margin-bottom: 0;
+}
+
+.music{
+    padding: 0 !important;
+    border-radius: 5px;
+    border: #a94614 2px solid ;
+}
+
+.container.music{
+    width: 750px;
+    height: 482px;
+}
+
+.container.music iframe{
+    border-radius: 0 0 5px 5px;
+}

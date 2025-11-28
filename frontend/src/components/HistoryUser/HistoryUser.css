@@ -1,0 +1,15 @@
+.history-user h2{
+    padding: 10px;
+    background-color: #a94614;
+    margin-bottom: 0 !important;
+}
+
+.history-user{
+    border: #a94614 2px solid;
+    border-radius: 10px;
+    padding: 0 !important;
+}
+
+.history-user .table{
+    margin-bottom: 0 !important;
+}
